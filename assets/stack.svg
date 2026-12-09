@@ -36,22 +36,22 @@
   
   <circle cx="43" cy="100" r="3.5" fill="#4ade80" />
   <text x="56" y="104" class="mono" font-size="12" font-weight="700" fill="#a7f3bc">Python</text>
-  <text x="242" y="104" class="mono" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">88%</text>
+  <text x="242" y="104" class="mono" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">77%</text>
   <rect x="258" y="96" width="538" height="7" rx="3.5" fill="#112414" />
-  <rect x="258" y="96" width="473" height="7" rx="3.5" fill="url(#barFill)" filter="url(#barGlow)" />
+  <rect x="258" y="96" width="414" height="7" rx="3.5" fill="url(#barFill)" filter="url(#barGlow)" />
   <circle cx="43" cy="127" r="3.5" fill="#4ade80" />
   <text x="56" y="131" class="mono" font-size="12" font-weight="700" fill="#a7f3bc">CSS</text>
-  <text x="242" y="131" class="mono" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">7%</text>
+  <text x="242" y="131" class="mono" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">11%</text>
   <rect x="258" y="123" width="538" height="7" rx="3.5" fill="#112414" />
-  <rect x="258" y="123" width="38" height="7" rx="3.5" fill="url(#barFill)" filter="url(#barGlow)" />
+  <rect x="258" y="123" width="59" height="7" rx="3.5" fill="url(#barFill)" filter="url(#barGlow)" />
   <circle cx="43" cy="154" r="3.5" fill="#4ade80" />
   <text x="56" y="158" class="mono" font-size="12" font-weight="700" fill="#a7f3bc">HTML</text>
-  <text x="242" y="158" class="mono" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">5%</text>
+  <text x="242" y="158" class="mono" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">9%</text>
   <rect x="258" y="150" width="538" height="7" rx="3.5" fill="#112414" />
-  <rect x="258" y="150" width="27" height="7" rx="3.5" fill="url(#barFill)" filter="url(#barGlow)" />
+  <rect x="258" y="150" width="48" height="7" rx="3.5" fill="url(#barFill)" filter="url(#barGlow)" />
   <circle cx="43" cy="181" r="3.5" fill="#4ade80" />
   <text x="56" y="185" class="mono" font-size="12" font-weight="700" fill="#a7f3bc">JavaScript</text>
-  <text x="242" y="185" class="mono" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">1%</text>
+  <text x="242" y="185" class="mono" font-size="12" font-weight="700" fill="#4ade80" text-anchor="end">3%</text>
   <rect x="258" y="177" width="538" height="7" rx="3.5" fill="#112414" />
-  <rect x="258" y="177" width="8" height="7" rx="3.5" fill="url(#barFill)" filter="url(#barGlow)" />
+  <rect x="258" y="177" width="16" height="7" rx="3.5" fill="url(#barFill)" filter="url(#barGlow)" />
 </svg>
